@@ -1,0 +1,114 @@
+Finance Quest — third-party question sources and licences
+========================================================
+
+Finance Quest does not author quiz questions locally. Every question in the
+database comes from an external source listed below. Source names, URLs and
+licence metadata are stored on every question row and shown beside questions
+and answer explanations in the app.
+
+1. OpenStax — Principles of Accounting, Volume 1: Financial Accounting
+--------------------------------------------------------------------
+Authors: Mitchell Franklin, Patty Graybeal, Dixon Cooper
+Publisher: OpenStax, Houston, Texas. Published 11 Apr 2019.
+Book: https://openstax.org/details/books/principles-financial-accounting
+Free web view: https://openstax.org/books/principles-financial-accounting/pages/1-why-it-matters
+Licence: Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
+Licence URL: https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+Required attribution:
+  Access for free at https://openstax.org/books/principles-financial-accounting/pages/1-why-it-matters
+
+Questions and odd-numbered answer-key entries are taken from the free OpenStax
+PDF and reformatted into four-option quiz items. OpenStax names, logos, covers
+and trademarks are not covered by the CC licence and are not reused here.
+Derivative quiz content derived from this source remains CC BY-NC-SA 4.0 and
+non-commercial.
+
+2. Final Accounts Quiz GSEB by V.
+---------------------------------
+Source: https://github.com/Ved-mangukiya/Final-Accounts-Quiz-GSEB
+File: questions.json
+Licence: MIT License
+
+MIT License
+
+Copyright (c) 2025 V
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+3. DECA Finance Cluster question bank by Maya!
+-----------------------------------------------
+Source: https://github.com/mayalh22/deca-finance-cluster
+File: questions.js
+Licence: MIT License
+
+MIT License
+
+Copyright (c) 2026 Maya!
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+4. ECO120 macro revision MCQs by Shanyu Zhang
+----------------------------------------------
+Source: https://github.com/shanyuzhang/eco120-macro-revision/blob/main/mcq-drill.html
+Licence: MIT License
+
+MIT License
+
+Copyright (c) 2026 Shanyu Zhang
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+Excluded sources
+----------------
+Sources whose terms do not grant permission to scrape, copy or redistribute
+their question text were excluded from the bank. NCERT/DIKSHA textbooks are
+CC BY-NC-ND, so their questions were not adapted into this quiz.

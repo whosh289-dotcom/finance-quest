@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'SF Pro Display',
+    'Helvetica Neue', 'Segoe UI', Roboto, Arial, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono',
+    'Courier New', monospace;
+
+  --color-orange-100: #ffeadb;
+  --color-orange-400: #ff853d;
+  --color-orange-600: #e04f00;
+  --color-orange-700: #b93f00;
+  --color-orange-900: #6f2600;
+  --color-orange-950: #431700;
+}
+
+@layer base {
+  :root {
+    --background: #f8f9fa;
+    --foreground: #000;
+    --card: #fff;
+    --card-foreground: #000;
+    --popover: #fff;
+    --popover-foreground: #000;
+    --primary: #ff5a00;
+    --primary-foreground: #fff;
+    --secondary: #f3f4f6;
+    --secondary-foreground: #000;
+    --muted: #f3f4f6;
+    --muted-foreground: #6b7280;
+    --accent: #ff5a00;
+    --accent-foreground: #fff;
+    --destructive: #ff5a00;
+    --destructive-foreground: #fff;
+    --border: #e5e7eb;
+    --input: #e5e7eb;
+    --ring: #ff5a00;
+  }
+
+  body {
+    background-color: var(--background);
+    color: var(--foreground);
+    font-family: var(--font-sans);
+  }
+}
+
+.font-heading {
+  font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text',
+    'Helvetica Neue', 'Segoe UI', Roboto, Arial, sans-serif;
+}
+
+.lively-bg {
+  z-index: 1;
+  background-color: transparent;
+  background-image: none;
+  position: relative;
+}
+
+.certificate-paper {
+  background-color: #fff;
+  background-image:
+    radial-gradient(circle at 84% 16%, #7dd3fc38 0, #0000 18rem),
+    radial-gradient(circle at 10% 90%, #ff5a0017 0, #0000 18rem);
+  background-size: auto, auto;
+}

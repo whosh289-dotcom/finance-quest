@@ -1,0 +1,1742 @@
+[
+  {
+    "chapter": 1,
+    "number": 1,
+    "question": "Accounting is sometimes called the \u201clanguage of _____.\u201d",
+    "options": [
+      "Wall Street",
+      "business",
+      "Main Street",
+      "financial statements"
+    ],
+    "answer": "B"
+  },
+  {
+    "chapter": 1,
+    "number": 3,
+    "question": "External users of financial accounting information include all of the following except ________.",
+    "options": [
+      "lenders such as bankers",
+      "governmental agencies such as the IRS",
+      "employees of a business",
+      "potential investors"
+    ],
+    "answer": "C"
+  },
+  {
+    "chapter": 1,
+    "number": 5,
+    "question": "All of the following are examples of managerial accounting activities except ________.",
+    "options": [
+      "preparing external financial statements in compliance with GAAP",
+      "deciding whether or not to use automation",
+      "making equipment repair or replacement decisions",
+      "measuring costs of production for each product produced"
+    ],
+    "answer": "A"
+  },
+  {
+    "chapter": 1,
+    "number": 7,
+    "question": "The primary purpose of what type of business is to serve a particular need in the community?",
+    "options": [
+      "for-profit",
+      "not-for-profit",
+      "manufacturing",
+      "retail"
+    ],
+    "answer": "B"
+  },
+  {
+    "chapter": 1,
+    "number": 9,
+    "question": "A governmental agency can best be described by which of the following statements?",
+    "options": [
+      "has a primary purpose of making a profit",
+      "has a primary purpose of using taxpayer funds to provide services",
+      "produces goods for sale to the public",
+      "has regular shareholder meetings"
+    ],
+    "answer": "B"
+  },
+  {
+    "chapter": 1,
+    "number": 15,
+    "question": "The accounting information of a privately held company is generally available to all of the following except for ________.",
+    "options": [
+      "governmental agencies",
+      "investors",
+      "creditors and lenders",
+      "competitors"
+    ],
+    "answer": "D"
+  },
+  {
+    "chapter": 1,
+    "number": 17,
+    "question": "Which of the following is typically required for entry-level positions in the accounting profession?",
+    "options": [
+      "bachelor\u2019s degree",
+      "master\u2019s degree",
+      "Certified Public Accountant (CPA)",
+      "Certified Management Accountant (CMA)"
+    ],
+    "answer": "A"
+  },
+  {
+    "chapter": 1,
+    "number": 19,
+    "question": "What type of organization primarily offers tax compliance, auditing, and consulting services?",
+    "options": [
+      "corporations",
+      "public accounting firms",
+      "governmental entities",
+      "universities"
+    ],
+    "answer": "B"
+  },
+  {
+    "chapter": 2,
+    "number": 1,
+    "question": "Which of these statements is not one of the financial statements?",
+    "options": [
+      "income statement",
+      "balance sheet",
+      "statement of cash flows",
+      "statement of owner investments"
+    ],
+    "answer": "D"
+  },
+  {
+    "chapter": 2,
+    "number": 5,
+    "question": "Assume a company has a $350 credit (not cash) sale. How would the transaction appear if the business uses accrual accounting?",
+    "options": [
+      "$350 would show up on the balance sheet as a sale.",
+      "$350 would show up on the income statement as a sale.",
+      "$350 would show up on the statement of cash flows as a cash outflow.",
+      "The transaction would not be reported because the cash was not exchanged."
+    ],
+    "answer": "B"
+  },
+  {
+    "chapter": 2,
+    "number": 7,
+    "question": "Owners have no personal liability under which legal business structure?",
+    "options": [
+      "a corporation",
+      "a partnership",
+      "a sole proprietorship",
+      "There is the potential for some personal liability in every business structure, though that liability varies"
+    ],
+    "answer": "D"
+  },
+  {
+    "chapter": 2,
+    "number": 9,
+    "question": "Which of the following decreases owner\u2019s equity?",
+    "options": [
+      "investments by owners",
+      "losses",
+      "gains",
+      "short-term loans"
+    ],
+    "answer": "B"
+  },
+  {
+    "chapter": 2,
+    "number": 13,
+    "question": "Which of the following is the correct order of preparing the financial statements?",
+    "options": [
+      "income statement, statement of cash flows, balance sheet, statement of owner\u2019s equity",
+      "income statement, statement of owner\u2019s equity, balance sheet, statement of cash flows",
+      "income statement, balance sheet, statement of owner\u2019s equity, statement of cash flows",
+      "income statement, balance sheet, statement of cash flows, statement of owner\u2019s equity"
+    ],
+    "answer": "B"
+  },
+  {
+    "chapter": 2,
+    "number": 15,
+    "question": "Which financial statement shows the financial performance of the company on a cash basis?",
+    "options": [
+      "balance sheet",
+      "statement of owner\u2019s equity",
+      "statement of cash flows",
+      "income statement"
+    ],
+    "answer": "C"
+  },
+  {
+    "chapter": 2,
+    "number": 17,
+    "question": "Working capital is an indication of the firm\u2019s ________.",
+    "options": [
+      "asset utilization",
+      "amount of noncurrent liabilities",
+      "liquidity",
+      "amount of noncurrent assets"
+    ],
+    "answer": "C"
+  },
+  {
+    "chapter": 3,
+    "number": 3,
+    "question": "The system of using a monetary unit, such as the US dollar, to value the transaction is known as which of the following?",
+    "options": [
+      "separate entity concept",
+      "monetary measurement concept",
+      "going concern assumption",
+      "time period assumption"
+    ],
+    "answer": "B"
+  },
+  {
+    "chapter": 3,
+    "number": 5,
+    "question": "The independent, nonprofit organization that sets financial accounting and reporting standards for both public- and private-sector businesses that use generally accepted accounting principles (GAAP) in the United States is which of the following?",
+    "options": [
+      "Financial Accounting Standards Board (FASB)",
+      "generally accepted accounting principles (GAAP)",
+      "Securities and Exchange Commission (SEC)",
+      "conceptual framework"
+    ],
+    "answer": "A"
+  },
+  {
+    "chapter": 3,
+    "number": 7,
+    "question": "These are used by the FASB, and it is a set of concepts that guide financial reporting.",
+    "options": [
+      "Financial Accounting Standards Board (FASB)",
+      "generally accepted accounting principles (GAAP)",
+      "Securities and Exchange Commission (SEC)",
+      "conceptual framework"
+    ],
+    "answer": "D"
+  },
+  {
+    "chapter": 3,
+    "number": 9,
+    "question": "Which of the following is the principle that a company must recognize revenue in the period in which it is earned; it is not considered earned until a product or service has been provided?",
+    "options": [
+      "revenue recognition principle",
+      "expense recognition (matching) principle",
+      "cost principle",
+      "full disclosure principle"
+    ],
+    "answer": "A"
+  },
+  {
+    "chapter": 3,
+    "number": 11,
+    "question": "Also known as the historical cost principle, ________ states that everything the company owns or controls (assets) must be recorded at their value at the date of acquisition.",
+    "options": [
+      "revenue recognition principle",
+      "expense recognition (matching) principle",
+      "cost principle",
+      "full disclosure principle"
+    ],
+    "answer": "C"
+  },
+  {
+    "chapter": 3,
+    "number": 13,
+    "question": "Which of the following does not accurately represent the accounting equation?",
+    "options": [
+      "Assets \u2013 Liabilities = Stockholders\u2019 Equity",
+      "Assets \u2013 Stockholders\u2019 Equity = Liabilities",
+      "Assets = Liabilities + Stockholders\u2019 Equity",
+      "Assets + Liabilities = Stockholders\u2019 Equity"
+    ],
+    "answer": "D"
+  },
+  {
+    "chapter": 3,
+    "number": 15,
+    "question": "Which of these accounts is an asset?",
+    "options": [
+      "Common Stock",
+      "Supplies",
+      "Accounts Payable",
+      "Fees Earned"
+    ],
+    "answer": "B"
+  },
+  {
+    "chapter": 3,
+    "number": 17,
+    "question": "If equity equals $100,000, which of the following is true?",
+    "options": [
+      "Assets exceed liabilities by $100,000.",
+      "Liabilities exceed equity by $100,000.",
+      "Assets + liabilities equal $100,000.",
+      "None of the above is true."
+    ],
+    "answer": "A"
+  },
+  {
+    "chapter": 3,
+    "number": 19,
+    "question": "The step-by-step process to record business activities and events to keep financial records up to date is ________.",
+    "options": [
+      "day-to-day cycle",
+      "accounting cycle",
+      "general ledger",
+      "journal"
+    ],
+    "answer": "B"
+  },
+  {
+    "chapter": 3,
+    "number": 21,
+    "question": "________ takes all transactions from the journal during a period and moves the information to a general ledger (ledger).",
+    "options": [
+      "Hitching",
+      "Posting",
+      "Vetting",
+      "Laxing"
+    ],
+    "answer": "B"
+  },
+  {
+    "chapter": 3,
+    "number": 23,
+    "question": "A company purchased a building twenty years ago for $150,000. The building currently has an appraised market value of $235,000. The company reports the building on its balance sheet at $235,000. What concept or principle has been violated?",
+    "options": [
+      "separate entity concept",
+      "recognition principle",
+      "monetary measurement concept",
+      "cost principle"
+    ],
+    "answer": "D"
+  },
+  {
+    "chapter": 3,
+    "number": 25,
+    "question": "What is the impact on the accounting equation when a payment of account payable is made?",
+    "options": [
+      "both sides increase",
+      "both sides decrease",
+      "only the Asset side changes",
+      "neither side changes"
+    ],
+    "answer": "B"
+  },
+  {
+    "chapter": 3,
+    "number": 27,
+    "question": "What is the impact on the accounting equation when a sale occurs?",
+    "options": [
+      "both sides increase",
+      "both sides decrease",
+      "only the Asset side changes",
+      "neither side changes"
+    ],
+    "answer": "A"
+  },
+  {
+    "chapter": 3,
+    "number": 29,
+    "question": "Which of the following accounts is increased by a debit?",
+    "options": [
+      "Common Stock",
+      "Accounts Payable",
+      "Supplies",
+      "Service Revenue"
+    ],
+    "answer": "C"
+  },
+  {
+    "chapter": 3,
+    "number": 31,
+    "question": "Which of the following pairs increase with credit entries?",
+    "options": [
+      "supplies and retained earnings",
+      "rent expense and unearned revenue",
+      "prepaid rent and common stock",
+      "unearned service revenue and accounts payable"
+    ],
+    "answer": "D"
+  },
+  {
+    "chapter": 3,
+    "number": 33,
+    "question": "Which of the following accounts will normally have a debit balance?",
+    "options": [
+      "Common Stock",
+      "Fees Earned",
+      "Supplies",
+      "Accounts Payable"
+    ],
+    "answer": "C"
+  },
+  {
+    "chapter": 3,
+    "number": 35,
+    "question": "Unearned service revenue occurs when which of the following occurs?",
+    "options": [
+      "company receives cash from a customer before performing the service",
+      "company pays cash before receiving a service from a supplier",
+      "company pays cash after receiving a service from a supplier",
+      "company receives cash from a customer after performing a service"
+    ],
+    "answer": "A"
+  },
+  {
+    "chapter": 3,
+    "number": 37,
+    "question": "Which of these transactions requires a debit entry to Cash?",
+    "options": [
+      "paid balance due to suppliers",
+      "sold merchandise on account",
+      "collected balance due from customers",
+      "purchased supplies for cash"
+    ],
+    "answer": "C"
+  },
+  {
+    "chapter": 3,
+    "number": 39,
+    "question": "Which of these accounts commonly requires both debit and credit entries?",
+    "options": [
+      "Sales Revenue",
+      "Utilities Expense",
+      "Accounts Receivable",
+      "Common Stock"
+    ],
+    "answer": "C"
+  },
+  {
+    "chapter": 3,
+    "number": 41,
+    "question": "Which of the following financial statements should be prepared first?",
+    "options": [
+      "Balance Sheet",
+      "Income Statement",
+      "Retained Earnings Statement",
+      "Statement of Cash Flows"
+    ],
+    "answer": "B"
+  },
+  {
+    "chapter": 4,
+    "number": 3,
+    "question": "Revenues and expenses must be recorded in the accounting period in which they were earned or incurred, no matter when cash receipts or outlays occur under which of the following accounting methods?",
+    "options": [
+      "accrual basis accounting",
+      "cash basis accounting",
+      "tax basis accounting",
+      "revenue basis accounting"
+    ],
+    "answer": "A"
+  },
+  {
+    "chapter": 4,
+    "number": 5,
+    "question": "Which of the following is a twelve-month reporting cycle that can begin in any month, except January 1, and records financial data for that twelve-month consecutive period?",
+    "options": [
+      "fixed year",
+      "interim period",
+      "calendar year",
+      "fiscal year"
+    ],
+    "answer": "D"
+  },
+  {
+    "chapter": 4,
+    "number": 7,
+    "question": "Which type of adjustment occurs when cash is not collected or paid, but the related income or expense is reportable in the current period?",
+    "options": [
+      "accrual",
+      "deferral",
+      "estimate",
+      "cull"
+    ],
+    "answer": "A"
+  },
+  {
+    "chapter": 4,
+    "number": 9,
+    "question": "If an adjustment includes an entry to Accumulated Depreciation, which type of adjustment is it?",
+    "options": [
+      "accrual",
+      "deferral",
+      "estimate",
+      "cull"
+    ],
+    "answer": "B"
+  },
+  {
+    "chapter": 4,
+    "number": 11,
+    "question": "Rent paid in advance is an example of which of the following?",
+    "options": [
+      "accrued expense",
+      "accrued revenue",
+      "deferred expense (prepaid expense)",
+      "deferred revenue (unearned revenue)"
+    ],
+    "answer": "C"
+  },
+  {
+    "chapter": 4,
+    "number": 13,
+    "question": "Revenue earned but not yet collected is an example of which of the following?",
+    "options": [
+      "accrued expense",
+      "accrued revenue",
+      "deferred expense (prepaid expense)",
+      "deferred revenue (unearned revenue)"
+    ],
+    "answer": "B"
+  },
+  {
+    "chapter": 4,
+    "number": 15,
+    "question": "Which of these transactions requires an adjusting entry (debit) to Unearned Revenue?",
+    "options": [
+      "revenue earned but not yet collected",
+      "revenue collected but not yet earned",
+      "revenue earned before being collected, when it is later collected",
+      "revenue collected before being earned, when it is later earned"
+    ],
+    "answer": "D"
+  },
+  {
+    "chapter": 4,
+    "number": 17,
+    "question": "Which of the following accounts\u2019 balance would be a different number on the Balance Sheet than it is on the adjusted trial balance?",
+    "options": [
+      "accumulated depreciation",
+      "unearned service revenue",
+      "retained earnings",
+      "dividends"
+    ],
+    "answer": "C"
+  },
+  {
+    "chapter": 4,
+    "number": 19,
+    "question": "On which financial statement would the Dividends account appear?",
+    "options": [
+      "Balance Sheet",
+      "Income Statement",
+      "Retained Earnings Statement",
+      "Statement of Cash Flows"
+    ],
+    "answer": "C"
+  },
+  {
+    "chapter": 5,
+    "number": 1,
+    "question": "Which of the following accounts is considered a temporary or nominal account?",
+    "options": [
+      "Fees Earned Revenue",
+      "Prepaid Advertising",
+      "Unearned Service Revenue",
+      "Prepaid Insurance"
+    ],
+    "answer": "A"
+  },
+  {
+    "chapter": 5,
+    "number": 3,
+    "question": "If a journal entry includes a debit or credit to the Cash account, it is most likely which of the following?",
+    "options": [
+      "a closing entry",
+      "an adjusting entry",
+      "an ordinary transaction entry",
+      "outside of the accounting cycle"
+    ],
+    "answer": "C"
+  },
+  {
+    "chapter": 5,
+    "number": 5,
+    "question": "Which of these accounts would be present in the closing entries?",
+    "options": [
+      "Dividends",
+      "Accounts Receivable",
+      "Unearned Service Revenue",
+      "Sales Tax Payable"
+    ],
+    "answer": "A"
+  },
+  {
+    "chapter": 5,
+    "number": 7,
+    "question": "Which of these accounts is never closed?",
+    "options": [
+      "Dividends",
+      "Retained Earnings",
+      "Service Fee Revenue",
+      "Income Summary"
+    ],
+    "answer": "B"
+  },
+  {
+    "chapter": 5,
+    "number": 9,
+    "question": "Which account would be credited when closing the account for fees earned for the year?",
+    "options": [
+      "Accounts Receivable",
+      "Fees Earned Revenue",
+      "Unearned Fee Revenue",
+      "Income Summary"
+    ],
+    "answer": "D"
+  },
+  {
+    "chapter": 5,
+    "number": 11,
+    "question": "Which of these accounts is included in the post-closing trial balance?",
+    "options": [
+      "Sales Revenue",
+      "Salaries Expense",
+      "Retained Earnings",
+      "Dividends"
+    ],
+    "answer": "C"
+  },
+  {
+    "chapter": 5,
+    "number": 13,
+    "question": "On which of the following would the year-end Retained Earnings balance be stated correctly?",
+    "options": [
+      "Unadjusted Trial Balance",
+      "Adjusted Trial Balance",
+      "Post-Closing Trial Balance",
+      "The Worksheet"
+    ],
+    "answer": "C"
+  },
+  {
+    "chapter": 5,
+    "number": 15,
+    "question": "If current assets are $112,000 and current liabilities are $56,000, what is the current ratio?",
+    "options": [
+      "200 percent",
+      "50 percent",
+      "2.0",
+      "$50,000"
+    ],
+    "answer": "C"
+  },
+  {
+    "chapter": 6,
+    "number": 1,
+    "question": "Which of the following is an example of a contra revenue account?",
+    "options": [
+      "sales",
+      "merchandise inventory",
+      "sales discounts",
+      "accounts payable"
+    ],
+    "answer": "C"
+  },
+  {
+    "chapter": 6,
+    "number": 3,
+    "question": "Which of the following numbers represents the discount percentage applied if a customer pays within a discount window and credit terms are 3/15, n/60?",
+    "options": [
+      "3",
+      "15",
+      "60",
+      "3 and 15"
+    ],
+    "answer": "A"
+  },
+  {
+    "chapter": 6,
+    "number": 5,
+    "question": "Which of the following is a disadvantage of the perpetual inventory system?",
+    "options": [
+      "Inventory information is in real-time.",
+      "Inventory is automatically updated.",
+      "It allows managers to make current decisions about purchases, stock, and sales.",
+      "It is cost-prohibitive."
+    ],
+    "answer": "D"
+  },
+  {
+    "chapter": 6,
+    "number": 7,
+    "question": "Which of the following is not a reason for the physical inventory count to differ from what is recognized on the company\u2019s books?",
+    "options": [
+      "mismanagement",
+      "shrinkage",
+      "damage",
+      "sale of services to customers"
+    ],
+    "answer": "D"
+  },
+  {
+    "chapter": 6,
+    "number": 9,
+    "question": "Which of the following accounts are used when recording a purchase?",
+    "options": [
+      "cash, merchandise inventory",
+      "accounts payable, merchandise inventory",
+      "A or B",
+      "cash, accounts payable"
+    ],
+    "answer": "C"
+  },
+  {
+    "chapter": 6,
+    "number": 11,
+    "question": "A retailer returns $400 worth of inventory to a manufacturer and receives a full refund. What accounts recognize this return before the retailer remits payment to the manufacturer?",
+    "options": [
+      "accounts payable, merchandise inventory",
+      "accounts payable, cash",
+      "cash, merchandise inventory",
+      "merchandise inventory, cost of goods sold"
+    ],
+    "answer": "A"
+  },
+  {
+    "chapter": 6,
+    "number": 13,
+    "question": "Which of the following accounts are used when recording the sales entry of a sale on credit?",
+    "options": [
+      "merchandise inventory, cash",
+      "accounts receivable, merchandise inventory",
+      "accounts receivable, sales",
+      "sales, cost of goods sold"
+    ],
+    "answer": "C"
+  },
+  {
+    "chapter": 6,
+    "number": 15,
+    "question": "A customer returns $870 worth of merchandise and receives a full refund. What accounts recognize this sales return (disregarding the merchandise condition entry) if the return occurs before the customer remits payment to the retailer?",
+    "options": [
+      "accounts receivable, sales returns and allowances",
+      "accounts receivable, cash",
+      "sales returns and allowances, merchandise inventory",
+      "accounts receivable, cost of goods sold"
+    ],
+    "answer": "A"
+  },
+  {
+    "chapter": 6,
+    "number": 17,
+    "question": "Which of the following is not a characteristic of FOB Destination?",
+    "options": [
+      "The seller pays for shipping.",
+      "The seller owns goods in transit.",
+      "The point of transfer is when the goods leave the seller\u2019s place of business.",
+      "The point of transfer is when the goods arrive at the buyer\u2019s place of business."
+    ],
+    "answer": "C"
+  },
+  {
+    "chapter": 6,
+    "number": 19,
+    "question": "Which of the following is not a characteristic of FOB Shipping Point?",
+    "options": [
+      "The buyer pays for shipping.",
+      "The buyer owns goods in transit.",
+      "The point of transfer is when the goods leave the seller\u2019s place of business.",
+      "The point of transfer is when the goods arrive at the buyer\u2019s place of business."
+    ],
+    "answer": "D"
+  },
+  {
+    "chapter": 6,
+    "number": 21,
+    "question": "Which of the following accounts would be reported under operating expenses on a multi-step income statement?",
+    "options": [
+      "sales",
+      "advertising expense",
+      "sales returns and allowances",
+      "interest expense"
+    ],
+    "answer": "B"
+  },
+  {
+    "chapter": 6,
+    "number": 23,
+    "question": "Which of the following accounts would not be reported under revenue on a simple income statement?",
+    "options": [
+      "interest revenue",
+      "net sales",
+      "rent revenue",
+      "operating expenses"
+    ],
+    "answer": "D"
+  },
+  {
+    "chapter": 7,
+    "number": 3,
+    "question": "Source documents ________.",
+    "options": [
+      "are input devices",
+      "are output devices",
+      "do not have to be on paper",
+      "cannot be electronic files"
+    ],
+    "answer": "C"
+  },
+  {
+    "chapter": 7,
+    "number": 5,
+    "question": "A document that asks you to return an identifying part of it with your payment is a(n) ________.",
+    "options": [
+      "source document",
+      "cloud document",
+      "point-of-sale document",
+      "turn-around document"
+    ],
+    "answer": "D"
+  },
+  {
+    "chapter": 7,
+    "number": 19,
+    "question": "The sum of all the accounts in the accounts receivable subsidiary ledger should ________.",
+    "options": [
+      "equal the accounts receivable account balance in the general ledger before posting any amounts",
+      "equal the accounts payable account balance in the general ledger before posting any amounts",
+      "equal the accounts receivable account balance in the general ledger after posting all amounts",
+      "equal the cash account balance in the general ledger after posting all amounts"
+    ],
+    "answer": "C"
+  },
+  {
+    "chapter": 7,
+    "number": 27,
+    "question": "Which of the following is not a way to prevent your computer from being attacked by ransomware?",
+    "options": [
+      "making sure your antivirus security programs are up to date",
+      "opening all attachments from emails from unknown senders",
+      "using secure (password protected) networks and backing up your files regularly",
+      "not using open Wi-Fi (nonpassword, nonencrypted) in public locations"
+    ],
+    "answer": "B"
+  },
+  {
+    "chapter": 7,
+    "number": 31,
+    "question": "Which of the following is not true about cybercurrency?",
+    "options": [
+      "Bitcoin is one of several cybercurrencies.",
+      "It is an alternate currency that does not go through the banking system.",
+      "It does not involve the actual exchange of physical currency.",
+      "All of these statements regarding Bitcoin are correct."
+    ],
+    "answer": "D"
+  },
+  {
+    "chapter": 8,
+    "number": 1,
+    "question": "Which of the following would a fraudster perceive as a pressure?",
+    "options": [
+      "lack of management oversight",
+      "everyone does it",
+      "living beyond one\u2019s means",
+      "lack of an internal audit function"
+    ],
+    "answer": "C"
+  },
+  {
+    "chapter": 8,
+    "number": 7,
+    "question": "There are three employees in the accounting department: payroll clerk, accounts payable clerk, and accounts receivable clerk. Which one of these employees should not make the daily deposit?",
+    "options": [
+      "payroll clerk",
+      "account payable clerk",
+      "accounts receivable clerk",
+      "none of them"
+    ],
+    "answer": "C"
+  },
+  {
+    "chapter": 8,
+    "number": 9,
+    "question": "What is the advantage of using technology in the internal control system?",
+    "options": [
+      "Passwords can be used to allow access by employees.",
+      "Any cash received does not need to be reconciled because the computer tracks all transactions.",
+      "Transactions are easily changed.",
+      "Employees cannot steal because all cash transactions are recorded by the computer/cash register."
+    ],
+    "answer": "A"
+  },
+  {
+    "chapter": 8,
+    "number": 13,
+    "question": "Petty cash is used to ________.",
+    "options": [
+      "write checks for frequent purchases",
+      "make small payments in cash",
+      "avoid having to retain receipts because the amounts are very small",
+      "pay for recurring purchases such as postage or office supplies"
+    ],
+    "answer": "B"
+  },
+  {
+    "chapter": 8,
+    "number": 15,
+    "question": "Which of the following items are found on a book side of the bank reconciliation?",
+    "options": [
+      "beginning bank balance",
+      "outstanding checks",
+      "interest income",
+      "error made by bank"
+    ],
+    "answer": "C"
+  },
+  {
+    "chapter": 8,
+    "number": 17,
+    "question": "What would be a reason a company would want to understate income?",
+    "options": [
+      "to help nudge its stock price higher",
+      "to lower its tax bill",
+      "to show an increase in overall profits",
+      "to increase investor confidence"
+    ],
+    "answer": "B"
+  },
+  {
+    "chapter": 8,
+    "number": 19,
+    "question": "At what point does revenue recognition occur?",
+    "options": [
+      "When the purchase order is received",
+      "When the seller receives the money for the job",
+      "When the seller has met \u201cperformance\u201d",
+      "When the purchaser makes payment"
+    ],
+    "answer": "C"
+  },
+  {
+    "chapter": 9,
+    "number": 1,
+    "question": "Which of the following is not a criterion to recognize revenue under GAAP?",
+    "options": [
+      "The earnings process must be completed.",
+      "A product or service must be provided.",
+      "Cash must be collected.",
+      "GAAP requires that the accrual basis accounting principle be used in the revenue recognition process."
+    ],
+    "answer": "C"
+  },
+  {
+    "chapter": 9,
+    "number": 3,
+    "question": "If a customer pays with a credit card and the service has been provided, which of the following accounts will be used to record the sales entry for this transaction?",
+    "options": [
+      "Cost of Goods Sold, Merchandise Inventory, Sales Revenue",
+      "Sales Revenue, Credit Card Expense, Accounts Receivable",
+      "Accounts Receivable, Merchandise Inventory, Credit Card Expense",
+      "Cost of Goods Sold, Credit Card Expense, Sales Revenue"
+    ],
+    "answer": "B"
+  },
+  {
+    "chapter": 9,
+    "number": 5,
+    "question": "Tines Commerce computes bad debt based on the allowance method. They determine their current year\u2019s balance estimation to be a credit of $45,000. The previous period had a credit balance in Allowance for Doubtful Accounts of $12,000. What should be the reported figure in the adjusting entry for the current period?",
+    "options": [
+      "$12,000",
+      "$45,000",
+      "$33,000",
+      "$57,000"
+    ],
+    "answer": "C"
+  },
+  {
+    "chapter": 9,
+    "number": 7,
+    "question": "Balloons Plus computes bad debt based on the allowance method. They determine their current year\u2019s balance estimation to be a credit of $84,000. The previous period had a credit balance in Allowance for Doubtful Accounts of $26,000. What should be the reported figure in the adjusting entry for the current period?",
+    "options": [
+      "$84,000",
+      "$58,000",
+      "$26,000",
+      "$110,000"
+    ],
+    "answer": "B"
+  },
+  {
+    "chapter": 9,
+    "number": 9,
+    "question": "Which method delays recognition of bad debt until the specific customer accounts receivable is identified?",
+    "options": [
+      "income statement method",
+      "balance sheet method",
+      "direct write-off method",
+      "allowance method"
+    ],
+    "answer": "C"
+  },
+  {
+    "chapter": 9,
+    "number": 11,
+    "question": "Which of the following best represents a positive product of a lower number of days\u2019 sales in receivables ratio?",
+    "options": [
+      "collection of receivables is quick, and cash can be used for other business expenditures",
+      "collection of receivables is slow, keeping cash secured to receivables",
+      "credit extension is lenient",
+      "the lender only lends to the top 10% of potential creditors"
+    ],
+    "answer": "A"
+  },
+  {
+    "chapter": 9,
+    "number": 13,
+    "question": "What information can best be elicited from a receivable ratio?",
+    "options": [
+      "company performance with current debt collection",
+      "credit extension effect on cash sales",
+      "likelihood of future customer bankruptcy filings",
+      "an increase in future credit sales to current customers"
+    ],
+    "answer": "A"
+  },
+  {
+    "chapter": 9,
+    "number": 15,
+    "question": "Which of the following is not a way to manage earnings?",
+    "options": [
+      "Change the method for bad debt estimation.",
+      "Change the figure for the uncollectible percentage.",
+      "Under the balance sheet aging method, change the past-due categories.",
+      "Change the dates of common stock issuance."
+    ],
+    "answer": "D"
+  },
+  {
+    "chapter": 9,
+    "number": 17,
+    "question": "Which statement is most directly affected by a change to net income?",
+    "options": [
+      "balance sheet",
+      "income statement",
+      "statement of retained earnings",
+      "statement of cash flows"
+    ],
+    "answer": "B"
+  },
+  {
+    "chapter": 9,
+    "number": 19,
+    "question": "Which of the following is true of a maturity date?",
+    "options": [
+      "It must be calculated in days, not in months or years.",
+      "It is the date when principal and interest on a note are to be repaid to the lender.",
+      "It is the date of establishment of note terms between a lender and customer.",
+      "It is not a characteristic of a note receivable."
+    ],
+    "answer": "B"
+  },
+  {
+    "chapter": 9,
+    "number": 21,
+    "question": "A customer takes out a loan of $130,000 on January 1, with a maturity date of 36 months, and an annual interest rate of 11%. If 6 months have passed since note establishment, what would be the recorded interest figure at that time?",
+    "options": [
+      "$7,150",
+      "$65,000",
+      "$14,300",
+      "$2,383"
+    ],
+    "answer": "A"
+  },
+  {
+    "chapter": 9,
+    "number": 23,
+    "question": "Orion Rentals is unable to collect on a note worth $25,000 and has accumulated interest of $250. It convert this note and interest to accounts receivable. After some time, Orion is still unable to collect the debt and it decides to sell the converted note to a collection agency. The collection agency will pay only 20% of the value of accounts receivable to Orion. What is the amount of cash paid to Orion from the collection agency?",
+    "options": [
+      "$5,000",
+      "$5,050",
+      "$20,000",
+      "$19,950"
+    ],
+    "answer": "B"
+  },
+  {
+    "chapter": 10,
+    "number": 1,
+    "question": "If a company has four lots of products for sale, purchase 1 (earliest) for $17, purchase 2 (middle) for $15, purchase 3 (middle) for $12, and purchase 4 (latest) for $14, which cost would be assumed to be sold first using LIFO costing?",
+    "options": [
+      "$17",
+      "$15",
+      "$12",
+      "$14"
+    ],
+    "answer": "D"
+  },
+  {
+    "chapter": 10,
+    "number": 3,
+    "question": "When inventory items are highly specialized, the best inventory costing method is ________.",
+    "options": [
+      "specific identification",
+      "first-in, first-out",
+      "last-in, first-out",
+      "weighted average"
+    ],
+    "answer": "A"
+  },
+  {
+    "chapter": 10,
+    "number": 5,
+    "question": "On which financial statement would the merchandise inventory account appear?",
+    "options": [
+      "balance sheet",
+      "income statement",
+      "both balance sheet and income statement",
+      "neither balance sheet nor income statement"
+    ],
+    "answer": "A"
+  },
+  {
+    "chapter": 10,
+    "number": 7,
+    "question": "Which accounting rule serves as the primary basis for the lower-of-cost-or-market methodology for inventory valuation?",
+    "options": [
+      "conservatism",
+      "consistency",
+      "optimism",
+      "pessimism"
+    ],
+    "answer": "A"
+  },
+  {
+    "chapter": 10,
+    "number": 9,
+    "question": "Which of these statements is false?",
+    "options": [
+      "If cost of goods sold is incorrect, ending inventory is usually incorrect too.",
+      "beginning inventory + purchases = cost of goods sold",
+      "ending inventory + cost of goods sold = goods available for sale",
+      "goods available for sale \u2013 beginning inventory = purchases"
+    ],
+    "answer": "B"
+  },
+  {
+    "chapter": 10,
+    "number": 11,
+    "question": "Which of the following describes features of a perpetual inventory system?",
+    "options": [
+      "Technology is normally used to record inventory changes.",
+      "Merchandise bought is recorded as purchases.",
+      "An adjusting journal entry is required at year end, to match physical counts to the asset account.",
+      "Inventory is updated at the end of the period."
+    ],
+    "answer": "A"
+  },
+  {
+    "chapter": 10,
+    "number": 13,
+    "question": "Which of the following would cause periodic ending inventory to be overstated?",
+    "options": [
+      "Goods held on consignment are omitted from the physical count.",
+      "Goods purchased and delivered, but not yet paid for, are included in the physical count.",
+      "Purchased goods shipped FOB destination and not yet delivered are included in the physical count.",
+      "None of the above"
+    ],
+    "answer": "C"
+  },
+  {
+    "chapter": 11,
+    "number": 1,
+    "question": "Property, Plant, and Equipment is considered which type of asset?",
+    "options": [
+      "current asset",
+      "contra asset",
+      "tangible asset",
+      "intangible asset"
+    ],
+    "answer": "C"
+  },
+  {
+    "chapter": 11,
+    "number": 3,
+    "question": "The legal protection that provides a company exclusive rights to produce and sell a unique product is known as which of the following?",
+    "options": [
+      "trademark",
+      "copyright",
+      "patent",
+      "goodwill"
+    ],
+    "answer": "C"
+  },
+  {
+    "chapter": 11,
+    "number": 5,
+    "question": "Ngo Company purchased a truck for $54,000. Sales tax amounted to $5,400; shipping costs amounted to $1,200; and one-year registration of the truck was $100. What is the total amount of costs that should be capitalized?",
+    "options": [
+      "$60,600",
+      "$66,100",
+      "$54,000",
+      "$59,400"
+    ],
+    "answer": "A"
+  },
+  {
+    "chapter": 11,
+    "number": 7,
+    "question": "Depreciation of a plant asset is the process of ________.",
+    "options": [
+      "asset valuation for statement of financial position purposes",
+      "allocation of the asset\u2019s cost to the periods of use",
+      "fund accumulation for the replacement of the asset",
+      "asset valuation based on current replacement cost data"
+    ],
+    "answer": "B"
+  },
+  {
+    "chapter": 11,
+    "number": 11,
+    "question": "How are intangible assets with an indefinite life treated?",
+    "options": [
+      "They are depreciated.",
+      "They are amortized.",
+      "They are depleted.",
+      "They are tested yearly for impairment."
+    ],
+    "answer": "D"
+  },
+  {
+    "chapter": 11,
+    "number": 13,
+    "question": "Which of the following represents an event that is less routine when accounting for long-term assets?",
+    "options": [
+      "recording an asset purchase",
+      "recording depreciation on an asset",
+      "recording accumulated depreciation for an asset or asset category",
+      "changing the estimated useful life of an asset"
+    ],
+    "answer": "D"
+  },
+  {
+    "chapter": 11,
+    "number": 15,
+    "question": "The loss in value from all causes within a property except those due to physical deterioration is known as which of the following?",
+    "options": [
+      "functional obsolescence",
+      "obsolescence",
+      "true obsolescence",
+      "deterioration"
+    ],
+    "answer": "A"
+  },
+  {
+    "chapter": 12,
+    "number": 1,
+    "question": "Which of the following is not considered a current liability?",
+    "options": [
+      "Accounts Payable",
+      "Unearned Revenue",
+      "the component of a twenty-year note payable due in year 20",
+      "current portion of a noncurrent note payable"
+    ],
+    "answer": "C"
+  },
+  {
+    "chapter": 12,
+    "number": 3,
+    "question": "The following is selected financial data from Block Industries: How much does Block Industries have in current liabilities?",
+    "options": [
+      "$19,800",
+      "$18,300",
+      "$12,300",
+      "$25,800"
+    ],
+    "answer": "D"
+  },
+  {
+    "chapter": 12,
+    "number": 5,
+    "question": "Nido Co. has a standing agreement with a supplier for purchasing car parts. The terms of the agreement are 3/15, n/30 from the invoice date of September 1. The company makes a purchase on September 1 for $5,000 and pays the amount due on September 13. What amount does Nido Co. pay in cash on September 13?",
+    "options": [
+      "$5,000",
+      "$4,850",
+      "$150",
+      "$4,250"
+    ],
+    "answer": "B"
+  },
+  {
+    "chapter": 12,
+    "number": 7,
+    "question": "Lime Co. incurs a $4,000 note with equal principal installment payments due for the next eight years. What is the amount of the current portion of the noncurrent note payable due in the second year?",
+    "options": [
+      "$800",
+      "$1,000",
+      "$500",
+      "nothing, since this is a noncurrent note payable"
+    ],
+    "answer": "C"
+  },
+  {
+    "chapter": 12,
+    "number": 9,
+    "question": "Blake Department Store sells television sets with one-year warranties that cover repair and replacement of television parts. In the month of June, Blake sells forty television sets with a per unit cost of $500. If Blake estimates warranty fulfillment at 10% of sales, what would be the warranty liability reported in June?",
+    "options": [
+      "$1,000",
+      "$2,000",
+      "$500",
+      "$20,000"
+    ],
+    "answer": "B"
+  },
+  {
+    "chapter": 12,
+    "number": 11,
+    "question": "Which of the following best describes a contingent liability that is unlikely to occur?",
+    "options": [
+      "remote",
+      "probable and estimable",
+      "reasonably possible",
+      "probable and inestimable"
+    ],
+    "answer": "A"
+  },
+  {
+    "chapter": 12,
+    "number": 13,
+    "question": "Which of the following is not a characteristic of a short-term note payable?",
+    "options": [
+      "Payment is due in less than a year.",
+      "It bears interest.",
+      "It can result from an accounts payable conversion.",
+      "It is reported on the balance sheet under noncurrent liabilities."
+    ],
+    "answer": "D"
+  },
+  {
+    "chapter": 12,
+    "number": 15,
+    "question": "Marathon Peanuts converts a $130,000 account payable into a short-term note payable, with an annual interest rate of 6%, and payable in four months. How much interest will Marathon Peanuts owe at the end of four months?",
+    "options": [
+      "$2,600",
+      "$7,800",
+      "$137,800",
+      "$132,600"
+    ],
+    "answer": "A"
+  },
+  {
+    "chapter": 12,
+    "number": 19,
+    "question": "An employee and employer cost-share health insurance. If the employee covers three-fourths of the cost and the employer covers the rest, what would be the employee\u2019s responsibility if the total premium was $825?",
+    "options": [
+      "$618.75",
+      "$206.25",
+      "$412.50",
+      "$275"
+    ],
+    "answer": "A"
+  },
+  {
+    "chapter": 13,
+    "number": 3,
+    "question": "The principal of a bond is ________.",
+    "options": [
+      "the person who sold the bond for the company",
+      "the person who bought the bond",
+      "the interest rate printed on the front of the bond",
+      "the face amount of the bond that will be paid back at maturity"
+    ],
+    "answer": "D"
+  },
+  {
+    "chapter": 13,
+    "number": 5,
+    "question": "On January 1, a company issued a 5-year $100,000 bond at 6%. Interest payments on the bond of $6,000 are to be made annually. If the company received proceeds of $112,300, how would the bond\u2019s issuance be quoted?",
+    "options": [
+      "1.123",
+      "112.30",
+      "0.890",
+      "89.05"
+    ],
+    "answer": "B"
+  },
+  {
+    "chapter": 13,
+    "number": 9,
+    "question": "On April 1 a company sells a 5-year, $60,000 bond with a 7% stated interest rate. The market interest on that day was also 7%. If interest is paid quarterly, the company makes interest payments of ________.",
+    "options": [
+      "$1,050",
+      "$3,150",
+      "$4,200",
+      "$5,250"
+    ],
+    "answer": "A"
+  },
+  {
+    "chapter": 13,
+    "number": 11,
+    "question": "When a bond sells at a discount, the carrying value ________ after each amortization entry.",
+    "options": [
+      "increases",
+      "decreases",
+      "stays the same",
+      "cannot be determined"
+    ],
+    "answer": "A"
+  },
+  {
+    "chapter": 13,
+    "number": 13,
+    "question": "The cash interest payment a corporation makes to its bondholders is based on ________.",
+    "options": [
+      "the market rate times the carrying value",
+      "the stated rate times the principal",
+      "the stated rate times the carrying value",
+      "the market rate times the principal"
+    ],
+    "answer": "B"
+  },
+  {
+    "chapter": 13,
+    "number": 15,
+    "question": "Naval Inc. issued $200,000 face value bonds at a discount and received $190,000. At the end of 2018, the balance in the Discount on Bonds Payable account is $5,000. This year\u2019s balance sheet will show a net liability of ________.",
+    "options": [
+      "$200,000",
+      "$180,000",
+      "$195,000",
+      "$205,000"
+    ],
+    "answer": "C"
+  },
+  {
+    "chapter": 13,
+    "number": 17,
+    "question": "Huang Inc. issued 100 bonds with a face value of $1,000 and a 5-year term at $960 each. The journal entry to record this transaction includes ________.",
+    "options": [
+      "a debit to Bonds Payable for $100,000",
+      "a debit to Discount on Bonds Payable for $4,000",
+      "a credit to cash for $96,000",
+      "a credit to Discount on Bonds Payable for $4,000"
+    ],
+    "answer": "B"
+  },
+  {
+    "chapter": 13,
+    "number": 19,
+    "question": "Gingko Inc. issued bonds with a face value of $100,000, a rate of 7%, and a 10-yearterm for $103,000. From this information, we know that the market rate of interest was ________.",
+    "options": [
+      "more than 7%",
+      "less than 7%",
+      "equal to 7%",
+      "equal to 1.3%"
+    ],
+    "answer": "B"
+  },
+  {
+    "chapter": 14,
+    "number": 1,
+    "question": "Which of the following is not a characteristic that sets preferred stock apart from common stock?",
+    "options": [
+      "voting rights",
+      "dividend payments",
+      "transferability",
+      "ownership"
+    ],
+    "answer": "D"
+  },
+  {
+    "chapter": 14,
+    "number": 3,
+    "question": "Your friend is considering incorporating and asks for advice. Which of the following is not a major concern?",
+    "options": [
+      "colors for the logo",
+      "which state in which to incorporate",
+      "number of shares of stock to authorize",
+      "selection of the corporation name"
+    ],
+    "answer": "A"
+  },
+  {
+    "chapter": 14,
+    "number": 5,
+    "question": "Which of the following is not one of the five primary responsibilities of the Securities and Exchange Commission (the SEC)?",
+    "options": [
+      "inform and protect investors",
+      "regulate securities law",
+      "facilitate capital formation",
+      "assure that dividends are paid by corporations"
+    ],
+    "answer": "D"
+  },
+  {
+    "chapter": 14,
+    "number": 7,
+    "question": "The number of shares that a corporation\u2019s incorporation documents allows it to sell is referred to as ________.",
+    "options": [
+      "issued stock",
+      "outstanding stock",
+      "common stock",
+      "authorized stock"
+    ],
+    "answer": "D"
+  },
+  {
+    "chapter": 14,
+    "number": 9,
+    "question": "Stock can be issued for all except which of the following?",
+    "options": [
+      "accounts payable",
+      "state income tax payments",
+      "property such as a delivery truck",
+      "services provided to the corporation such as legal fees"
+    ],
+    "answer": "B"
+  },
+  {
+    "chapter": 14,
+    "number": 11,
+    "question": "A company issued 30 shares of $.50 par value common stock for $12,000. The credit to additional paid-in capital would be ________.",
+    "options": [
+      "$11,985",
+      "$12,000",
+      "$15",
+      "$10,150"
+    ],
+    "answer": "A"
+  },
+  {
+    "chapter": 14,
+    "number": 13,
+    "question": "The date the board of directors votes to declare and pay a cash dividend is called the:",
+    "options": [
+      "date of stockholder\u2019s meeting",
+      "date of payment",
+      "date of declaration",
+      "date of liquidation"
+    ],
+    "answer": "C"
+  },
+  {
+    "chapter": 14,
+    "number": 15,
+    "question": "Stockholders\u2019 equity consists of which of the following?",
+    "options": [
+      "bonds payable",
+      "retained earnings and accounts receivable",
+      "retained earnings and paid-in capital",
+      "discounts and premiums on bond payable"
+    ],
+    "answer": "C"
+  },
+  {
+    "chapter": 14,
+    "number": 19,
+    "question": "Owner\u2019s equity represents which of the following?",
+    "options": [
+      "the amount of funding the company has from issuing bonds",
+      "the sum of the retained earnings and accounts receivable account balances",
+      "the total of retained earnings plus paid-in capital",
+      "the business owner\u2019s/owners\u2019 share of the company, also known as net worth or net assets"
+    ],
+    "answer": "D"
+  },
+  {
+    "chapter": 14,
+    "number": 21,
+    "question": "Which of the following measures the portion of a corporation\u2019s profit allocated to each outstanding share of common stock?",
+    "options": [
+      "retained earnings",
+      "EPS",
+      "EBITDA",
+      "NOPAT"
+    ],
+    "answer": "B"
+  },
+  {
+    "chapter": 14,
+    "number": 23,
+    "question": "The correct formula for the calculation of earnings per share is ________.",
+    "options": [
+      "(Net income + Preferred dividends) / Weighted average common shares outstanding",
+      "Net income / Weighted average common shares outstanding",
+      "(Net income \u2013 Preferred dividends) / Weighted average common shares outstanding",
+      "(Net income \u2013 Preferred dividends) / Treasury shares outstanding"
+    ],
+    "answer": "C"
+  },
+  {
+    "chapter": 15,
+    "number": 1,
+    "question": "A partnership ________.",
+    "options": [
+      "has one owner",
+      "can issue stock",
+      "pays taxes on partnership income",
+      "can have more than one general partner"
+    ],
+    "answer": "D"
+  },
+  {
+    "chapter": 15,
+    "number": 3,
+    "question": "Which of the following is a disadvantage of the partnership form of organization?",
+    "options": [
+      "limited life",
+      "no taxation at the partnership level",
+      "flexibility in business operations",
+      "combining of financial resources"
+    ],
+    "answer": "A"
+  },
+  {
+    "chapter": 15,
+    "number": 7,
+    "question": "Which one of the following would not be considered in the development of a partnership agreement?",
+    "options": [
+      "profit and loss levels",
+      "processing disputes",
+      "stock options",
+      "asset contributions"
+    ],
+    "answer": "C"
+  },
+  {
+    "chapter": 15,
+    "number": 9,
+    "question": "What type of assets may a partner not contribute to a partnership?",
+    "options": [
+      "accounts receivable",
+      "furniture",
+      "equipment",
+      "personal credit cards"
+    ],
+    "answer": "D"
+  },
+  {
+    "chapter": 15,
+    "number": 11,
+    "question": "Thandie and Marco are partners with capital balances of $60,000. They share profits and losses at 50% each. Chris contributes $30,000 to the partnership for a 1/3 share. What amount should the partnership record as a bonus to Chris?",
+    "options": [
+      "$20,000",
+      "$15,000",
+      "$10.500",
+      "$5,000"
+    ],
+    "answer": "A"
+  },
+  {
+    "chapter": 15,
+    "number": 13,
+    "question": "Thandie and Marco are partners with capital balances of $60,000. They share profits and losses at 50%. Chris contributes $90,000 to the partnership for a 1/3 share. What amount should the partnership record as an individual bonus to each of the old partners?",
+    "options": [
+      "$10,000",
+      "$7,000",
+      "$3,000",
+      "$20,000"
+    ],
+    "answer": "A"
+  },
+  {
+    "chapter": 15,
+    "number": 15,
+    "question": "When a partnership dissolves, the first step in the dissolution process is to ________.",
+    "options": [
+      "allocate the gain or loss on sale based on income sharing ratio",
+      "pay off liabilities",
+      "sell noncash assets",
+      "divide the remaining cash among the partners"
+    ],
+    "answer": "C"
+  },
+  {
+    "chapter": 15,
+    "number": 17,
+    "question": "Prior to proceeding with the liquidation, the partnership should ________.",
+    "options": [
+      "prepare adjusting entries without closing",
+      "complete the accounting cycle for final operational period",
+      "prepare only closing entries",
+      "complete financial statements only"
+    ],
+    "answer": "B"
+  },
+  {
+    "chapter": 16,
+    "number": 1,
+    "question": "Which of the following statements is false?",
+    "options": [
+      "Noncash activities should be reported in accrual basis financial statements.",
+      "Net cash flow from operating activities relates to normal business operations.",
+      "Net income usually equals net cash flow from operating activities.",
+      "The statement of cash flows is an essential part of the basic financial statements."
+    ],
+    "answer": "C"
+  },
+  {
+    "chapter": 16,
+    "number": 3,
+    "question": "Which is the proper order of the sections of the statement of cash flows? 16 \u2022 Multiple Choice     895",
+    "options": [
+      "financing, investing, operating",
+      "operating, investing, financing",
+      "investing, operating, financing",
+      "operating, financing, investing"
+    ],
+    "answer": "B"
+  },
+  {
+    "chapter": 16,
+    "number": 5,
+    "question": "Which of these transactions would be part of the operating section?",
+    "options": [
+      "land purchased, with note payable",
+      "sales of product, for cash",
+      "cash paid for purchase of equipment",
+      "dividend payments to shareholders, paid in cash"
+    ],
+    "answer": "B"
+  },
+  {
+    "chapter": 16,
+    "number": 7,
+    "question": "What is the effect on cash when current noncash operating assets increase?",
+    "options": [
+      "Cash increases by the same amount.",
+      "Cash decreases by the same amount.",
+      "Cash decreases by twice as much.",
+      "Cash does not change."
+    ],
+    "answer": "B"
+  },
+  {
+    "chapter": 16,
+    "number": 9,
+    "question": "What is the effect on cash when current noncash operating assets decrease?",
+    "options": [
+      "Cash increases by the same amount.",
+      "Cash decreases by the same amount.",
+      "Cash decreases by twice as much.",
+      "Cash does not change."
+    ],
+    "answer": "A"
+  },
+  {
+    "chapter": 16,
+    "number": 13,
+    "question": "Which of the following would be included in the financing section?",
+    "options": [
+      "loss on sale of investments",
+      "depreciation expense",
+      "increase in notes receivable",
+      "decrease in notes payable"
+    ],
+    "answer": "D"
+  },
+  {
+    "chapter": 16,
+    "number": 15,
+    "question": "Which of the following is a stronger indicator of cash flow flexibility?",
+    "options": [
+      "cash flow from operating activities",
+      "cash flow to sales ratio",
+      "free cash flow",
+      "all three indicate comparable degrees of flexibility"
+    ],
+    "answer": "C"
+  }
+]

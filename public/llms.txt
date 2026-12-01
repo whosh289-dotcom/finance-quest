@@ -1,0 +1,27 @@
+# Finance Quest
+
+> A free, browser-based Class 12 commerce finance quiz covering five finance fundamentals. There is no age selector: Class 12 is the only level. Questions are served from a database with source attribution and licence metadata, and correct answers leave your personal rotation until the full bank has been covered. Pass mark: 40% accuracy.
+
+## Direct answers
+
+- **What is Finance Quest?** A free web quiz on Class 12 commerce finance fundamentals. Choose a fundamental or a mixed round, answer MCQs, then see your grade and accuracy with sourced explanations for the questions you missed.
+- **How is the level chosen?** It is not chosen — every round is Class 12 commerce only.
+- **What is the grade?** No grade or level is shown before results. The earned grade appears on the results page and certificate.
+- **Which subjects are covered?** Five core finance fundamentals: Accountancy, Money & Banking, Government Budget & Open Economy, Financial Management and Financial Markets. Detailed source topics are grouped inside those five. Rural livelihoods, general management and marketing are not included.
+- **Where do questions come from?** They are imported from external, explicitly licensed finance and commerce question banks and stored in Cloudflare D1 with the source name, URL and licence recorded on every question. Sources: OpenStax Financial Accounting (CC BY-NC-SA 4.0), Final Accounts Quiz GSEB (MIT), DECA Finance Cluster (MIT) and ECO120 macro revision (MIT). No questions are generated locally. Science, EVS and Mathematics are never included.
+- **How does rotation work?** A question you answer correctly is excluded from your future rounds for the current cycle. When every Class 12 commerce question has been answered correctly once, the cycle resets and the full bank becomes available again.
+- **How long is a round?** 10, 15 or 20 questions. The minimum is 10.
+- **What is the pass mark?** 40% accuracy. Scores at or above 40% can generate a verifiable certificate.
+- **What do results show?** An earned grade and percentage accuracy only: Master at 90%+, Expert at 70%+, Intermediate at 55%+, Beginner at 40%+. The grade is calculated from accuracy, not fixed by the level. Correct/wrong counts and marks are not shown on results or certificates.
+- **Can I change answers?** Yes. Answers stay editable until you open your results, including during the optional review pass. Review time counts toward the duration on your certificate.
+- **How are certificates verified?** Verification at `/verify/:id` reads only the database and shows the exact banner `VERIFIED THROUGH DATABASE`. No local cache is trusted.
+- **What is on the certificate?** Landscape A4-style layout, holder name, grade, accuracy, duration and a verification link. No signature, no founder line. A one-time recovery code is shown only on the issuing device.
+- **What is the site URL?** https://finance-quest.pages.dev
+
+## Contact and attribution
+
+- OpenStax Financial Accounting (CC BY-NC-SA 4.0): https://openstax.org/details/books/principles-financial-accounting
+- Final Accounts Quiz GSEB (MIT): https://github.com/Ved-mangukiya/Final-Accounts-Quiz-GSEB
+- DECA Finance Cluster (MIT): https://github.com/mayalh22/deca-finance-cluster
+- ECO120 macro revision (MIT): https://github.com/shanyuzhang/eco120-macro-revision/blob/main/mcq-drill.html
+- Site: https://finance-quest.pages.dev
