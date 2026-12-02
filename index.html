@@ -3,10 +3,14 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>Finance Quest — Class 12 Commerce &amp; Accountancy Quiz</title>
+    <title>Finance Quest — Interactive Finance, Accounting &amp; Economics Quiz</title>
     <meta
       name="description"
-      content="Free Class 12 commerce finance quiz across 732 sourced MCQs: Accountancy, Money &amp; Banking, Budget, Financial Management &amp; Markets. 40% pass certificate."
+      content="Free interactive finance quiz with 732 sourced MCQs across Financial Accounting, Balance Sheets, Profit &amp; Loss, Money &amp; Banking, Budget, Corporate Finance &amp; Markets."
+    />
+    <meta
+      name="keywords"
+      content="Finance Quest, interactive finance quiz, finance quiz online, accounting mcq quiz, balance sheet quiz, profit and loss quiz, money and banking quiz, corporate finance quiz, financial markets quiz, macroeconomics mcq, finance formulas, Class 12 commerce quiz, OpenStax accounting quiz"
     />
     <meta name="author" content="Bhavik Sakarkar" />
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
@@ -15,31 +19,31 @@
     <link rel="canonical" href="https://finance-quest.pages.dev/" />
     <link rel="alternate" type="text/plain" title="LLMs Context" href="/llms.txt" />
     <link rel="alternate" type="text/plain" title="LLMs Full Corpus" href="/llms-full.txt" />
+    <link rel="alternate" type="application/ld+json" title="Schema.org Graph" href="/schema.jsonld" />
 
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Finance Quest" />
     <meta property="og:locale" content="en_US" />
     <meta property="og:url" content="https://finance-quest.pages.dev/" />
-    <meta property="og:title" content="Finance Quest — Class 12 Commerce Finance Quiz" />
+    <meta property="og:title" content="Finance Quest — Interactive Finance, Accounting &amp; Economics Quiz" />
     <meta
       property="og:description"
-      content="Class 12 commerce finance fundamentals in Accountancy, Money & Banking, Government Budget & Open Economy, Financial Management and Financial Markets. Openly licensed questions stored in a database; correct answers leave your rotation. Pass mark 40%."
+      content="Interactive finance &amp; accounting quiz covering 732 sourced MCQs across Financial Accounting, Balance Sheet, Profit &amp; Loss, Money &amp; Banking, Public Finance, Corporate Finance, and Financial Markets. Pass mark 40%."
     />
     <meta property="og:image" content="https://finance-quest.pages.dev/og-image.png" />
     <meta property="og:image:type" content="image/png" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content="Finance Quest — Class 12 finance fundamentals quiz" />
+    <meta property="og:image:alt" content="Finance Quest — Interactive Finance, Accounting &amp; Economics Quiz" />
 
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:creator" content="@whosh289" />
-    <meta name="twitter:title" content="Finance Quest — Class 12 Commerce Finance Quiz" />
+    <meta name="twitter:title" content="Finance Quest — Interactive Finance, Accounting &amp; Economics Quiz" />
     <meta
       name="twitter:description"
-      content="Class 12 commerce finance fundamentals in Accountancy, Money & Banking, Government Budget & Open Economy, Financial Management and Financial Markets. Pass mark 40%."
+      content="732 sourced finance, accounting, markets &amp; macroeconomics MCQs with explanations, rotation tracking, and database-verified certificates."
     />
     <meta name="twitter:image" content="https://finance-quest.pages.dev/og-image.png" />
-    <meta name="twitter:image:alt" content="Finance Quest — Class 12 finance fundamentals quiz" />
+    <meta name="twitter:image:alt" content="Finance Quest — Interactive Finance, Accounting &amp; Economics Quiz" />
 
     <meta name="google-site-verification" content="aSH94K901T9yxSxHWnoP88D_exEuAlXMi2A6PLlMqo0" />
     <meta name="google-site-verification" content="K2iOdhhxbD46DTYmcah63XfYKlZEsbhFY-d0JGiNsdU" />
@@ -61,7 +65,8 @@
             "@id": "https://finance-quest.pages.dev/#website",
             "url": "https://finance-quest.pages.dev/",
             "name": "Finance Quest",
-            "description": "A free Class 12 commerce finance quiz with openly licensed questions stored in a database.",
+            "alternateName": ["Finance Quest Quiz", "Interactive Finance Quiz"],
+            "description": "Free interactive finance, accounting, capital markets, and macroeconomics MCQ quiz with 732 openly licensed questions in Cloudflare D1.",
             "inLanguage": "en",
             "publisher": { "@id": "https://finance-quest.pages.dev/#author" }
           },
@@ -69,7 +74,15 @@
             "@type": "Person",
             "@id": "https://finance-quest.pages.dev/#author",
             "name": "Bhavik Sakarkar",
+            "description": "Vibe coder and student developer creating Finance Quest and Pharmacy Interactive.",
             "url": "https://bhavik-sakarkar-portfolio.pages.dev",
+            "knowsAbout": [
+              "Financial Accounting",
+              "Corporate Financial Management",
+              "Capital Markets",
+              "Macroeconomics",
+              "Web Engineering"
+            ],
             "sameAs": [
               "https://github.com/whosh289-dotcom",
               "https://bhavik-sakarkar-portfolio.pages.dev"
@@ -80,6 +93,7 @@
             "@id": "https://finance-quest.pages.dev/#organization",
             "name": "Finance Quest",
             "url": "https://finance-quest.pages.dev/",
+            "founder": { "@id": "https://finance-quest.pages.dev/#author" },
             "logo": {
               "@type": "ImageObject",
               "url": "https://finance-quest.pages.dev/apple-touch-icon.png"
@@ -89,9 +103,10 @@
             "@type": "WebPage",
             "@id": "https://finance-quest.pages.dev/#webpage",
             "url": "https://finance-quest.pages.dev/",
-            "name": "Finance Quest — Class 12 Commerce Finance Quiz",
+            "name": "Finance Quest — Interactive Finance, Accounting & Economics Quiz",
             "isPartOf": { "@id": "https://finance-quest.pages.dev/#website" },
             "about": { "@id": "https://finance-quest.pages.dev/#quiz" },
+            "mainEntity": { "@id": "https://finance-quest.pages.dev/#catalog" },
             "inLanguage": "en",
             "primaryImageOfPage": {
               "@type": "ImageObject",
@@ -101,14 +116,19 @@
           {
             "@type": "Quiz",
             "@id": "https://finance-quest.pages.dev/#quiz",
-            "name": "Finance Quest (Class 12 Commerce & Accountancy Quiz)",
-            "alternateName": ["Finance Quest", "Finance Quest CBSE Class 12 Quiz"],
+            "name": "Finance Quest — Interactive Finance, Accounting & Economics Quiz",
+            "alternateName": [
+              "Finance Quest",
+              "Interactive Finance Quiz",
+              "Accounting & Finance MCQ Practice",
+              "Class 12 Commerce & Accountancy Quiz"
+            ],
             "url": "https://finance-quest.pages.dev/quiz",
-            "description": "732 Class 12 commerce finance multiple-choice questions from openly licensed sources stored in Cloudflare D1, with a 10-question minimum and a 40% pass mark.",
-            "disambiguatingDescription": "Browser-based Class 12 CBSE/NCERT Commerce and Accountancy MCQ platform by Bhavik Sakarkar (distinct from career finance modeling or personal finance apps).",
-            "educationalLevel": "Class 12",
+            "description": "732 sourced finance, financial accounting, balance sheet, money & banking, public finance, corporate finance, and capital markets MCQs stored in Cloudflare D1 with 10-question minimum rounds and a 40% pass mark.",
+            "disambiguatingDescription": "Browser-based interactive finance, accounting, and economics MCQ quiz platform by Bhavik Sakarkar using OpenStax, DECA, GSEB, and ECO120 open question banks.",
+            "educationalLevel": "Class 12 & Introductory Undergraduate Finance",
             "learningResourceType": "Quiz",
-            "assesses": "Class 12 Accountancy, Macroeconomics (Money & Banking, Budget & Open Economy), Financial Management, and Financial Markets",
+            "assesses": "Financial Accounting, Balance Sheets, Profit & Loss, Cost of Goods Sold, Money & Banking, Government Budget, Open Economy & Forex, Corporate Financial Management, Financial Markets",
             "numberOfQuestions": 732,
             "inLanguage": "en",
             "isAccessibleForFree": true,
@@ -121,12 +141,19 @@
             "@type": "SoftwareApplication",
             "@id": "https://finance-quest.pages.dev/#app",
             "name": "Finance Quest",
-            "alternateName": "Finance Quest — Class 12 Commerce Finance Quiz",
+            "alternateName": ["Finance Quest — Interactive Finance Quiz", "Finance Quest Class 12 Quiz"],
             "applicationCategory": "EducationalApplication",
             "operatingSystem": "Web",
             "url": "https://finance-quest.pages.dev/",
             "image": "https://finance-quest.pages.dev/og-image.png",
-            "description": "Browser-based Class 12 commerce finance quiz across 732 sourced MCQs with rotation tracking and database-verified certificates.",
+            "description": "Interactive web quiz across 732 openly licensed finance, accounting, markets & economics MCQs with rotation tracking, formula reference guide, and database-verified certificates.",
+            "featureList": [
+              "732 sourced MCQs across 5 core fundamentals and 9 focused topic hubs",
+              "10, 15, or 20 question custom rounds with automatic question rotation",
+              "Worked explanations with per-question open-licence attribution",
+              "Core Finance, Accounting & Macroeconomics Formulas Reference Guide",
+              "Database-verified achievement certificates on Cloudflare D1 (/verify/:id)"
+            ],
             "sameAs": [
               "https://github.com/whosh289-dotcom/finance-quest",
               "https://bhavik-sakarkar-portfolio.pages.dev"
@@ -136,15 +163,33 @@
             "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
           },
           {
+            "@type": "ItemList",
+            "@id": "https://finance-quest.pages.dev/#catalog",
+            "name": "Finance Quest Topic Hubs & Formula Reference",
+            "numberOfItems": 10,
+            "itemListElement": [
+              { "@type": "ListItem", "position": 1, "name": "Financial Accounting & Trial Balance (196 MCQs)", "url": "https://finance-quest.pages.dev/topics/financial-accounting" },
+              { "@type": "ListItem", "position": 2, "name": "Balance Sheet, Assets & Liabilities (144 MCQs)", "url": "https://finance-quest.pages.dev/topics/balance-sheet" },
+              { "@type": "ListItem", "position": 3, "name": "Profit & Loss Statement & Earnings (94 MCQs)", "url": "https://finance-quest.pages.dev/topics/profit-and-loss" },
+              { "@type": "ListItem", "position": 4, "name": "Trading Account, COGS & Final Accounts (19 MCQs)", "url": "https://finance-quest.pages.dev/topics/trading-and-final-accounts" },
+              { "@type": "ListItem", "position": 5, "name": "Money Supply, Credit Multiplier & Central Banking (64 MCQs)", "url": "https://finance-quest.pages.dev/topics/money-and-banking" },
+              { "@type": "ListItem", "position": 6, "name": "Government Budget, Fiscal Deficit & Public Finance (62 MCQs)", "url": "https://finance-quest.pages.dev/topics/government-budget" },
+              { "@type": "ListItem", "position": 7, "name": "Balance of Payments, Forex & Open Economy Macro (38 MCQs)", "url": "https://finance-quest.pages.dev/topics/open-economy-macroeconomics" },
+              { "@type": "ListItem", "position": 8, "name": "Corporate Financial Management & Capital Structure (55 MCQs)", "url": "https://finance-quest.pages.dev/topics/financial-management" },
+              { "@type": "ListItem", "position": 9, "name": "Financial Markets, Money Markets & SEBI Regulation (60 MCQs)", "url": "https://finance-quest.pages.dev/topics/financial-markets" },
+              { "@type": "ListItem", "position": 10, "name": "Finance, Accounting & Macroeconomics Formulas Guide", "url": "https://finance-quest.pages.dev/guides/finance-formulas" }
+            ]
+          },
+          {
             "@type": "FAQPage",
             "@id": "https://finance-quest.pages.dev/#faq",
             "mainEntity": [
               {
                 "@type": "Question",
-                "name": "What subjects and how many questions does Finance Quest cover?",
+                "name": "What finance, accounting, and economics topics does Finance Quest cover?",
                 "acceptedAnswer": {
                   "@type": "Answer",
-                  "text": "Finance Quest covers 732 sourced Class 12 commerce MCQs across five fundamentals: Accountancy (453), Government Budget & Open Economy (100), Money & Banking (64), Financial Markets (60), and Financial Management (55)."
+                  "text": "Finance Quest covers 732 sourced MCQs across Financial Accounting (196), Balance Sheets (144), Profit & Loss (94), Trading & Final Accounts (19), Money & Banking (64), Government Budget (62), Open Economy & BoP (38), Financial Markets (60), and Corporate Financial Management (55)."
                 }
               },
               {
@@ -152,7 +197,7 @@
                 "name": "How do Finance Quest rounds and passing grades work?",
                 "acceptedAnswer": {
                   "@type": "Answer",
-                  "text": "Choose 10, 15, or 20 questions per round. Questions answered correctly leave your personal rotation until all 732 items are covered. Scoring 40% or above earns a graded certificate (Beginner 40%+, Intermediate 55%+, Expert 70%+, Master 90%+)."
+                  "text": "Choose 10, 15, or 20 questions per round. Questions answered correctly leave your personal rotation until all 732 items are covered. Scoring 40% or above unlocks a graded, database-verified certificate (Beginner 40%+, Intermediate 55%+, Expert 70%+, Master 90%+)."
                 }
               },
               {
@@ -160,7 +205,7 @@
                 "name": "Where do Finance Quest questions come from?",
                 "acceptedAnswer": {
                   "@type": "Answer",
-                  "text": "Every question is stored in Cloudflare D1 with source URL and open licence metadata from OpenStax Principles of Financial Accounting (CC BY-NC-SA 4.0), Final Accounts Quiz GSEB (MIT), DECA Finance Cluster (MIT), and ECO120 Macro Revision (MIT)."
+                  "text": "Every MCQ is stored in Cloudflare D1 with source URL and open licence metadata from OpenStax Principles of Financial Accounting (CC BY-NC-SA 4.0), Final Accounts Quiz GSEB (MIT), DECA Finance Cluster (MIT), and ECO120 Macro Revision (MIT)."
                 }
               },
               {
@@ -168,7 +213,7 @@
                 "name": "How does certificate verification work on Finance Quest?",
                 "acceptedAnswer": {
                   "@type": "Answer",
-                  "text": "Every issued certificate gets a unique /verify/:id page backed directly by Cloudflare D1 database records, returning VERIFIED THROUGH DATABASE with holder name, earned grade, accuracy, and duration."
+                  "text": "Every issued certificate includes a public verification route (/verify/:id) checked directly against Cloudflare D1 database records, returning VERIFIED THROUGH DATABASE with holder name, grade, accuracy, and duration."
                 }
               }
             ]
@@ -181,38 +226,56 @@
     <div id="root">
       <main style="max-width:860px;margin:0 auto;padding:32px 20px;font-family:system-ui,-apple-system,sans-serif;line-height:1.65">
         <header>
-          <h1>Finance Quest — Class 12 Commerce &amp; Accountancy Quiz</h1>
+          <h1>Finance Quest — Interactive Finance, Accounting &amp; Economics Quiz</h1>
           <p>
             <strong>Finance Quest</strong> (<code>finance-quest.pages.dev</code>) is a free browser-based
-            Class 12 commerce quiz built by Bhavik Sakarkar covering <strong>732 openly licensed MCQs</strong>
-            across Accountancy, Economics, and Business Studies. Correct answers leave your personal rotation until
-            the full bank is covered, and scoring 40% or higher unlocks a database-verified certificate.
+            interactive finance quiz built by Bhavik Sakarkar (vibe coder and student developer) covering
+            <strong>732 openly licensed MCQs</strong> across Financial Accounting, Balance Sheets, Profit &amp; Loss,
+            Money &amp; Banking, Public Finance, Corporate Financial Management, and Financial Markets. Correct
+            answers leave your personal rotation until the full bank is covered, and scoring 40% or higher unlocks a
+            database-verified certificate.
           </p>
         </header>
         <section>
-          <h2>Five core Class 12 finance fundamentals</h2>
+          <h2>Five core finance fundamentals</h2>
           <ul>
             <li><a href="/fundamentals/accountancy">Accountancy (453 MCQs)</a> — Financial Accounting, Balance Sheet, Profit &amp; Loss, Trading Account · <a href="/quiz?fundamental=accountancy&amp;questions=10">Start quiz</a></li>
-            <li><a href="/fundamentals/money-and-banking">Money &amp; Banking (64 MCQs)</a> — Money supply, credit multiplier, RBI monetary policy · <a href="/quiz?fundamental=money-and-banking&amp;questions=10">Start quiz</a></li>
+            <li><a href="/fundamentals/money-and-banking">Money &amp; Banking (64 MCQs)</a> — Money supply, credit multiplier, central bank monetary policy · <a href="/quiz?fundamental=money-and-banking&amp;questions=10">Start quiz</a></li>
             <li><a href="/fundamentals/government-budget-and-open-economy">Government Budget &amp; Open Economy (100 MCQs)</a> — Fiscal deficit, BoP, foreign exchange · <a href="/quiz?fundamental=government-budget-and-open-economy&amp;questions=10">Start quiz</a></li>
             <li><a href="/fundamentals/financial-management">Financial Management (55 MCQs)</a> — Capital structure, trading on equity, working capital · <a href="/quiz?fundamental=financial-management&amp;questions=10">Start quiz</a></li>
             <li><a href="/fundamentals/financial-markets">Financial Markets (60 MCQs)</a> — Money market instruments, capital markets, SEBI · <a href="/quiz?fundamental=financial-markets&amp;questions=10">Start quiz</a></li>
           </ul>
-          <p><a href="/quiz">Start mixed Class 12 finance fundamentals quiz</a></p>
+          <p><a href="/quiz">Start mixed finance fundamentals quiz</a> · <a href="/guides/finance-formulas">Finance &amp; Accounting Formulas Guide</a></p>
+        </section>
+        <section>
+          <h2>Nine focused finance, accounting &amp; economics topic hubs</h2>
+          <ul>
+            <li><a href="/topics/financial-accounting">Financial Accounting &amp; Trial Balance (196 MCQs)</a></li>
+            <li><a href="/topics/balance-sheet">Balance Sheet, Assets &amp; Liabilities (144 MCQs)</a></li>
+            <li><a href="/topics/profit-and-loss">Profit &amp; Loss Statement &amp; Earnings (94 MCQs)</a></li>
+            <li><a href="/topics/trading-and-final-accounts">Trading Account, COGS &amp; Final Accounts (19 MCQs)</a></li>
+            <li><a href="/topics/money-and-banking">Money Supply, Credit Multiplier &amp; Central Banking (64 MCQs)</a></li>
+            <li><a href="/topics/government-budget">Government Budget, Fiscal Deficit &amp; Public Finance (62 MCQs)</a></li>
+            <li><a href="/topics/open-economy-macroeconomics">Balance of Payments, Forex &amp; Open Economy Macro (38 MCQs)</a></li>
+            <li><a href="/topics/financial-management">Corporate Financial Management &amp; Capital Structure (55 MCQs)</a></li>
+            <li><a href="/topics/financial-markets">Financial Markets, Money Markets &amp; SEBI Regulation (60 MCQs)</a></li>
+          </ul>
         </section>
         <section>
           <h2>Frequently asked questions</h2>
           <dl>
-            <dt><strong>What subjects and how many questions does Finance Quest cover?</strong></dt>
-            <dd>Finance Quest covers 732 sourced Class 12 commerce MCQs across five fundamentals: Accountancy (453), Government Budget &amp; Open Economy (100), Money &amp; Banking (64), Financial Markets (60), and Financial Management (55).</dd>
+            <dt><strong>What finance, accounting, and economics topics does Finance Quest cover?</strong></dt>
+            <dd>Finance Quest covers 732 sourced MCQs across Financial Accounting (196), Balance Sheets (144), Profit &amp; Loss (94), Trading &amp; Final Accounts (19), Money &amp; Banking (64), Government Budget (62), Open Economy &amp; BoP (38), Financial Markets (60), and Corporate Financial Management (55).</dd>
             <dt><strong>How do Finance Quest rounds and passing grades work?</strong></dt>
-            <dd>Choose 10, 15, or 20 questions per round. Questions answered correctly leave your personal rotation until the full bank is covered. Scoring 40% or above unlocks a database-verified certificate.</dd>
-            <dt><strong>Where do the questions come from?</strong></dt>
-            <dd>OpenStax Principles of Financial Accounting (CC BY-NC-SA 4.0), Final Accounts Quiz GSEB (MIT), DECA Finance Cluster (MIT), and ECO120 Macro Revision (MIT).</dd>
+            <dd>Choose 10, 15, or 20 questions per round. Questions answered correctly leave your personal rotation until all 732 items are covered. Scoring 40% or above unlocks a graded, database-verified certificate (Beginner 40%+, Intermediate 55%+, Expert 70%+, Master 90%+).</dd>
+            <dt><strong>Where do Finance Quest questions come from?</strong></dt>
+            <dd>Every MCQ is stored in Cloudflare D1 with source URL and open licence metadata from OpenStax Principles of Financial Accounting (CC BY-NC-SA 4.0), Final Accounts Quiz GSEB (MIT), DECA Finance Cluster (MIT), and ECO120 Macro Revision (MIT).</dd>
+            <dt><strong>How does certificate verification work on Finance Quest?</strong></dt>
+            <dd>Every issued certificate includes a public verification route (/verify/:id) checked directly against Cloudflare D1 database records, returning VERIFIED THROUGH DATABASE with holder name, grade, accuracy, and duration.</dd>
           </dl>
         </section>
         <footer>
-          <p>Built by <a href="https://bhavik-sakarkar-portfolio.pages.dev">Bhavik Sakarkar</a> · <a href="https://github.com/whosh289-dotcom/finance-quest">GitHub</a> · <a href="/llms.txt">llms.txt</a> · <a href="/llms-full.txt">llms-full.txt</a> · <a href="/THIRD_PARTY_NOTICES.txt">Third-party notices</a></p>
+          <p>Built by <a href="https://bhavik-sakarkar-portfolio.pages.dev">Bhavik Sakarkar</a> (vibe coder and student developer) · <a href="https://github.com/whosh289-dotcom/finance-quest">GitHub</a> · <a href="/llms.txt">llms.txt</a> · <a href="/llms-full.txt">llms-full.txt</a> · <a href="/schema.jsonld">schema.jsonld</a> · <a href="/THIRD_PARTY_NOTICES.txt">Third-party notices</a></p>
         </footer>
       </main>
     </div>

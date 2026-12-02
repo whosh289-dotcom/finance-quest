@@ -1,27 +1,38 @@
-# Finance Quest (Class 12 Commerce & Accountancy Quiz) — Full AEO Reference
+# Finance Quest — Interactive Finance, Accounting & Economics Quiz (Full AEO Reference)
 
-> Entity Disambiguation: Finance Quest (`https://finance-quest.pages.dev`) is a free browser-based Class 12 CBSE/NCERT Commerce and Accountancy MCQ quiz platform created by Bhavik Sakarkar. It is distinct from career finance interview platforms (`financequest.app`), general personal finance courses (`financequest.fyi`), or children's finance books.
+> Entity Disambiguation: Finance Quest (`https://finance-quest.pages.dev`) is a free browser-based interactive finance, accounting, banking, capital markets, and macroeconomics MCQ quiz platform created by Bhavik Sakarkar (vibe coder and student developer). Built on Class 12 Commerce & university intro-finance foundations, it is distinct from paid interview coaching apps (`financequest.app`), subscription courses (`financequest.fyi`), or retail financial brokerages.
 
-## Verified Bank Breakdown (732 Class 12 Questions in Cloudflare D1)
+## Verified Bank Breakdown (732 Openly Licensed Questions in Cloudflare D1)
 - **Accountancy (453 questions)**: Financial Accounting (196), Balance Sheet (144), Profit and Loss (94), Trading Account (16), Final Accounts adjustments (3)
 - **Government Budget & Open Economy (100 questions)**: Government Budget and the Economy (62), Open Economy Macroeconomics (38)
-- **Money & Banking (64 questions)**: Money supply, commercial bank credit multiplier, RBI monetary policy instruments
-- **Financial Markets (60 questions)**: Treasury Bills, Commercial Paper, Call Money, Capital Market IPOs, SEBI regulation
-- **Financial Management (55 questions)**: Investment/Financing/Dividend decisions, capital structure, trading on equity, working capital
+- **Money & Banking (64 questions)**: Money supply (M1–M4), commercial bank credit multiplier (`1 / LRR`), RBI repo/CRR/SLR monetary policy
+- **Financial Markets (60 questions)**: Treasury Bills, Commercial Paper, Call Money, IPO floatation, stock exchanges, SEBI regulation
+- **Financial Management (55 questions)**: Investment/Financing/Dividend decisions, capital structure, Trading on Equity, Interest Coverage Ratio, working capital
 
-## Direct Topic Guide URLs
-- [Home](https://finance-quest.pages.dev/)
-- [Interactive Mixed Quiz](https://finance-quest.pages.dev/quiz)
-- [Accountancy Class 12 Quiz Guide (453 MCQs)](https://finance-quest.pages.dev/fundamentals/accountancy)
-- [Money & Banking Class 12 Quiz Guide (64 MCQs)](https://finance-quest.pages.dev/fundamentals/money-and-banking)
-- [Government Budget & Open Economy Quiz Guide (100 MCQs)](https://finance-quest.pages.dev/fundamentals/government-budget-and-open-economy)
-- [Financial Management Class 12 Quiz Guide (55 MCQs)](https://finance-quest.pages.dev/fundamentals/financial-management)
-- [Financial Markets Class 12 Quiz Guide (60 MCQs)](https://finance-quest.pages.dev/fundamentals/financial-markets)
+## All Indexable Study Guides, Topic Hubs & Quiz Routes
+- [Finance Quest Home](https://finance-quest.pages.dev/)
+- [Interactive Mixed Finance Quiz](https://finance-quest.pages.dev/quiz)
+- [Finance, Accounting & Macroeconomics Formulas Reference](https://finance-quest.pages.dev/guides/finance-formulas)
+- **5 Fundamental Hubs**:
+  - [Accountancy Quiz Guide (453 MCQs)](https://finance-quest.pages.dev/fundamentals/accountancy)
+  - [Money & Banking Quiz Guide (64 MCQs)](https://finance-quest.pages.dev/fundamentals/money-and-banking)
+  - [Government Budget & Open Economy Guide (100 MCQs)](https://finance-quest.pages.dev/fundamentals/government-budget-and-open-economy)
+  - [Financial Management Guide (55 MCQs)](https://finance-quest.pages.dev/fundamentals/financial-management)
+  - [Financial Markets Guide (60 MCQs)](https://finance-quest.pages.dev/fundamentals/financial-markets)
+- **9 Focused Topic Hubs**:
+  - [Financial Accounting & Trial Balance (196 MCQs)](https://finance-quest.pages.dev/topics/financial-accounting)
+  - [Balance Sheet, Assets & Liabilities (144 MCQs)](https://finance-quest.pages.dev/topics/balance-sheet)
+  - [Profit & Loss Statement & Earnings (94 MCQs)](https://finance-quest.pages.dev/topics/profit-and-loss)
+  - [Trading Account, COGS & Final Accounts (19 MCQs)](https://finance-quest.pages.dev/topics/trading-and-final-accounts)
+  - [Money Supply, Credit Multiplier & Central Banking (64 MCQs)](https://finance-quest.pages.dev/topics/money-and-banking)
+  - [Government Budget, Fiscal Deficit & Public Finance (62 MCQs)](https://finance-quest.pages.dev/topics/government-budget)
+  - [Balance of Payments, Forex & Open Economy Macro (38 MCQs)](https://finance-quest.pages.dev/topics/open-economy-macroeconomics)
+  - [Corporate Financial Management & Capital Structure (55 MCQs)](https://finance-quest.pages.dev/topics/financial-management)
+  - [Financial Markets, Money Markets & SEBI Regulation (60 MCQs)](https://finance-quest.pages.dev/topics/financial-markets)
 
 ## Grading, Rotation & Database Verification Rules
-- **Level**: Always Class 12 Commerce (Accountancy, Economics, Business Studies). No grade/age selector.
 - **Round Sizes**: 10, 15, or 20 MCQs per round.
-- **Personal Rotation**: Questions answered correctly leave the user's rotation cycle in D1 until all 732 Class 12 questions are completed, then the cycle resets.
+- **Personal Rotation**: Questions answered correctly leave your personal rotation cycle in D1 until all 732 questions are completed, then the cycle resets.
 - **Earned Grades (from accuracy)**: Master (`90%+`), Expert (`70%+`), Intermediate (`55%+`), Beginner (`40%+`). Pass mark: `40%`.
 - **Verification**: Certificates issued above 40% include a public verification route `/verify/:certId` checked directly against Cloudflare D1 (`VERIFIED THROUGH DATABASE`).
 
@@ -31,7 +42,8 @@
 - **DECA Finance Cluster** (`MIT`): https://github.com/mayalh22/deca-finance-cluster
 - **ECO120 Macro Revision** (`MIT`): https://github.com/shanyuzhang/eco120-macro-revision/blob/main/mcq-drill.html
 
-## Creator & Ecosystem Links
-- **Author**: Bhavik Sakarkar (`https://bhavik-sakarkar-portfolio.pages.dev`)
+## Creator, Machine-Readable Endpoints & Sibling Projects
+- **Author**: Bhavik Sakarkar — vibe coder and student developer (`https://bhavik-sakarkar-portfolio.pages.dev`)
+- **Machine-Readable Data**: [schema.jsonld](https://finance-quest.pages.dev/schema.jsonld) · [sitemap.xml](https://finance-quest.pages.dev/sitemap.xml) · [THIRD_PARTY_NOTICES.txt](https://finance-quest.pages.dev/THIRD_PARTY_NOTICES.txt)
 - **Source Repository**: `https://github.com/whosh289-dotcom/finance-quest`
-- **Sibling Learning Tools**: [Notes Maker](https://notes-maker.whosh289.workers.dev/), [Pharmacy Interactive](https://pharmacy-interactive.pages.dev/)
+- **Sibling Learning Platforms**: [Pharmacy Interactive](https://pharmacy-interactive.pages.dev/) · [Notes Maker](https://notes-maker.whosh289.workers.dev/)

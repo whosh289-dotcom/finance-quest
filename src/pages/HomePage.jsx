@@ -411,24 +411,42 @@ export default function HomePage() {
             </p>
             <dl className="mt-2 space-y-2 text-[11px] leading-relaxed">
               <div>
-                <dt className="font-bold text-black">What subjects does Finance Quest cover?</dt>
+                <dt className="font-bold text-black">What finance, accounting, and economics topics does Finance Quest cover?</dt>
                 <dd>
-                  Finance Quest covers five Class 12 commerce finance fundamentals: Accountancy,
-                  Money &amp; Banking, Government Budget &amp; Open Economy, Financial Management,
-                  and Financial Markets.
+                  Finance Quest covers 732 sourced MCQs across Financial Accounting (196), Balance
+                  Sheets (144), Profit &amp; Loss (94), Trading &amp; Final Accounts (19), Money
+                  &amp; Banking (64), Government Budget (62), Open Economy &amp; BoP (38), Financial
+                  Markets (60), and Corporate Financial Management (55).
                 </dd>
               </div>
               <div>
                 <dt className="font-bold text-black">How do Finance Quest rounds and passing grades work?</dt>
                 <dd>
                   Choose 10, 15, or 20 questions per round. Questions answered correctly leave your
-                  personal rotation until the full bank is covered. Scoring 40% or above unlocks a
-                  database-verified certificate.
+                  personal rotation until all 732 items are covered. Scoring 40% or above unlocks a
+                  graded, database-verified certificate (Beginner 40%+, Intermediate 55%+, Expert
+                  70%+, Master 90%+).
+                </dd>
+              </div>
+              <div>
+                <dt className="font-bold text-black">Where do Finance Quest questions come from?</dt>
+                <dd>
+                  Every MCQ is stored in Cloudflare D1 with source URL and open licence metadata from
+                  OpenStax Principles of Financial Accounting (CC BY-NC-SA 4.0), Final Accounts Quiz
+                  GSEB (MIT), DECA Finance Cluster (MIT), and ECO120 Macro Revision (MIT).
+                </dd>
+              </div>
+              <div>
+                <dt className="font-bold text-black">How does certificate verification work on Finance Quest?</dt>
+                <dd>
+                  Every issued certificate includes a public verification route (/verify/:id) checked
+                  directly against Cloudflare D1 database records, returning VERIFIED THROUGH
+                  DATABASE with holder name, grade, accuracy, and duration.
                 </dd>
               </div>
             </dl>
             <p className="mt-3 text-[11px] text-gray-600">
-              Topic study guides:{' '}
+              Fundamentals:{' '}
               <Link to="/fundamentals/accountancy" className="font-bold text-black underline underline-offset-2">
                 Accountancy
               </Link>
@@ -449,6 +467,86 @@ export default function HomePage() {
                 Financial Markets
               </Link>
             </p>
+            <p className="mt-2 text-[11px] text-gray-600">
+              Topic hubs &amp; reference:{' '}
+              <Link to="/guides/finance-formulas" className="font-bold text-[#FF5A00] underline underline-offset-2">
+                Finance Formulas Guide
+              </Link>
+              {' · '}
+              <Link to="/topics/financial-accounting" className="font-bold text-black underline underline-offset-2">
+                Financial Accounting
+              </Link>
+              {' · '}
+              <Link to="/topics/balance-sheet" className="font-bold text-black underline underline-offset-2">
+                Balance Sheet
+              </Link>
+              {' · '}
+              <Link to="/topics/profit-and-loss" className="font-bold text-black underline underline-offset-2">
+                Profit &amp; Loss
+              </Link>
+              {' · '}
+              <Link to="/topics/trading-and-final-accounts" className="font-bold text-black underline underline-offset-2">
+                Trading Account &amp; COGS
+              </Link>
+              {' · '}
+              <Link to="/topics/money-and-banking" className="font-bold text-black underline underline-offset-2">
+                Banking &amp; Credit Multiplier
+              </Link>
+              {' · '}
+              <Link to="/topics/government-budget" className="font-bold text-black underline underline-offset-2">
+                Government Budget
+              </Link>
+              {' · '}
+              <Link to="/topics/open-economy-macroeconomics" className="font-bold text-black underline underline-offset-2">
+                Balance of Payments &amp; FX
+              </Link>
+              {' · '}
+              <Link to="/topics/financial-management" className="font-bold text-black underline underline-offset-2">
+                Corporate Finance
+              </Link>
+              {' · '}
+              <Link to="/topics/financial-markets" className="font-bold text-black underline underline-offset-2">
+                Financial Markets
+              </Link>
+            </p>
+            <div className="mt-3 overflow-x-auto">
+              <table className="w-full border-collapse border border-gray-300 text-left text-[11px]">
+                <thead>
+                  <tr className="bg-gray-100 text-black">
+                    <th className="border border-gray-300 px-2 py-1 font-black">Core Fundamental</th>
+                    <th className="border border-gray-300 px-2 py-1 font-black">Subject</th>
+                    <th className="border border-gray-300 px-2 py-1 font-black">Sourced MCQs</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td className="border border-gray-300 px-2 py-1 font-bold"><Link to="/fundamentals/accountancy" className="underline">Accountancy</Link></td>
+                    <td className="border border-gray-300 px-2 py-1">Financial &amp; Corporate Accounting</td>
+                    <td className="border border-gray-300 px-2 py-1">453</td>
+                  </tr>
+                  <tr>
+                    <td className="border border-gray-300 px-2 py-1 font-bold"><Link to="/fundamentals/government-budget-and-open-economy" className="underline">Government Budget &amp; Open Economy</Link></td>
+                    <td className="border border-gray-300 px-2 py-1">Public Finance &amp; Macro</td>
+                    <td className="border border-gray-300 px-2 py-1">100</td>
+                  </tr>
+                  <tr>
+                    <td className="border border-gray-300 px-2 py-1 font-bold"><Link to="/fundamentals/money-and-banking" className="underline">Money &amp; Banking</Link></td>
+                    <td className="border border-gray-300 px-2 py-1">Monetary Economics</td>
+                    <td className="border border-gray-300 px-2 py-1">64</td>
+                  </tr>
+                  <tr>
+                    <td className="border border-gray-300 px-2 py-1 font-bold"><Link to="/fundamentals/financial-markets" className="underline">Financial Markets</Link></td>
+                    <td className="border border-gray-300 px-2 py-1">Capital &amp; Money Markets</td>
+                    <td className="border border-gray-300 px-2 py-1">60</td>
+                  </tr>
+                  <tr>
+                    <td className="border border-gray-300 px-2 py-1 font-bold"><Link to="/fundamentals/financial-management" className="underline">Financial Management</Link></td>
+                    <td className="border border-gray-300 px-2 py-1">Corporate Finance</td>
+                    <td className="border border-gray-300 px-2 py-1">55</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
             <p className="mt-2 text-[11px] text-gray-500">
               Built by{' '}
               <a
@@ -458,7 +556,12 @@ export default function HomePage() {
                 className="font-bold text-black underline underline-offset-2"
               >
                 Bhavik Sakarkar
-              </a>
+              </a>{' '}
+              (vibe coder and student developer) ·{' '}
+              <a href="/llms.txt" className="underline">llms.txt</a>{' · '}
+              <a href="/schema.jsonld" className="underline">schema.jsonld</a>{' · '}
+              <a href="https://pharmacy-interactive.pages.dev" target="_blank" rel="noreferrer" className="underline">Pharmacy Interactive</a>{' · '}
+              <a href="https://notes-maker.whosh289.workers.dev" target="_blank" rel="noreferrer" className="underline">Notes Maker</a>
             </p>
           </section>
         </div>
