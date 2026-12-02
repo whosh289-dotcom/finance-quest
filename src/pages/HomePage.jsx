@@ -427,7 +427,29 @@ export default function HomePage() {
                 </dd>
               </div>
             </dl>
-            <p className="mt-3 text-[11px] text-gray-500">
+            <p className="mt-3 text-[11px] text-gray-600">
+              Topic study guides:{' '}
+              <Link to="/fundamentals/accountancy" className="font-bold text-black underline underline-offset-2">
+                Accountancy
+              </Link>
+              {' · '}
+              <Link to="/fundamentals/money-and-banking" className="font-bold text-black underline underline-offset-2">
+                Money &amp; Banking
+              </Link>
+              {' · '}
+              <Link to="/fundamentals/government-budget-and-open-economy" className="font-bold text-black underline underline-offset-2">
+                Budget &amp; Open Economy
+              </Link>
+              {' · '}
+              <Link to="/fundamentals/financial-management" className="font-bold text-black underline underline-offset-2">
+                Financial Management
+              </Link>
+              {' · '}
+              <Link to="/fundamentals/financial-markets" className="font-bold text-black underline underline-offset-2">
+                Financial Markets
+              </Link>
+            </p>
+            <p className="mt-2 text-[11px] text-gray-500">
               Built by{' '}
               <a
                 href="https://bhavik-sakarkar-portfolio.pages.dev"

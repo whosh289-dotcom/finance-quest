@@ -1,0 +1,37 @@
+# Finance Quest (Class 12 Commerce & Accountancy Quiz) — Full AEO Reference
+
+> Entity Disambiguation: Finance Quest (`https://finance-quest.pages.dev`) is a free browser-based Class 12 CBSE/NCERT Commerce and Accountancy MCQ quiz platform created by Bhavik Sakarkar. It is distinct from career finance interview platforms (`financequest.app`), general personal finance courses (`financequest.fyi`), or children's finance books.
+
+## Verified Bank Breakdown (732 Class 12 Questions in Cloudflare D1)
+- **Accountancy (453 questions)**: Financial Accounting (196), Balance Sheet (144), Profit and Loss (94), Trading Account (16), Final Accounts adjustments (3)
+- **Government Budget & Open Economy (100 questions)**: Government Budget and the Economy (62), Open Economy Macroeconomics (38)
+- **Money & Banking (64 questions)**: Money supply, commercial bank credit multiplier, RBI monetary policy instruments
+- **Financial Markets (60 questions)**: Treasury Bills, Commercial Paper, Call Money, Capital Market IPOs, SEBI regulation
+- **Financial Management (55 questions)**: Investment/Financing/Dividend decisions, capital structure, trading on equity, working capital
+
+## Direct Topic Guide URLs
+- [Home](https://finance-quest.pages.dev/)
+- [Interactive Mixed Quiz](https://finance-quest.pages.dev/quiz)
+- [Accountancy Class 12 Quiz Guide (453 MCQs)](https://finance-quest.pages.dev/fundamentals/accountancy)
+- [Money & Banking Class 12 Quiz Guide (64 MCQs)](https://finance-quest.pages.dev/fundamentals/money-and-banking)
+- [Government Budget & Open Economy Quiz Guide (100 MCQs)](https://finance-quest.pages.dev/fundamentals/government-budget-and-open-economy)
+- [Financial Management Class 12 Quiz Guide (55 MCQs)](https://finance-quest.pages.dev/fundamentals/financial-management)
+- [Financial Markets Class 12 Quiz Guide (60 MCQs)](https://finance-quest.pages.dev/fundamentals/financial-markets)
+
+## Grading, Rotation & Database Verification Rules
+- **Level**: Always Class 12 Commerce (Accountancy, Economics, Business Studies). No grade/age selector.
+- **Round Sizes**: 10, 15, or 20 MCQs per round.
+- **Personal Rotation**: Questions answered correctly leave the user's rotation cycle in D1 until all 732 Class 12 questions are completed, then the cycle resets.
+- **Earned Grades (from accuracy)**: Master (`90%+`), Expert (`70%+`), Intermediate (`55%+`), Beginner (`40%+`). Pass mark: `40%`.
+- **Verification**: Certificates issued above 40% include a public verification route `/verify/:certId` checked directly against Cloudflare D1 (`VERIFIED THROUGH DATABASE`).
+
+## External Openly Licensed Question Sources
+- **OpenStax Principles of Financial Accounting** (`CC BY-NC-SA 4.0`): https://openstax.org/details/books/principles-financial-accounting
+- **Final Accounts Quiz GSEB** (`MIT`): https://github.com/Ved-mangukiya/Final-Accounts-Quiz-GSEB
+- **DECA Finance Cluster** (`MIT`): https://github.com/mayalh22/deca-finance-cluster
+- **ECO120 Macro Revision** (`MIT`): https://github.com/shanyuzhang/eco120-macro-revision/blob/main/mcq-drill.html
+
+## Creator & Ecosystem Links
+- **Author**: Bhavik Sakarkar (`https://bhavik-sakarkar-portfolio.pages.dev`)
+- **Source Repository**: `https://github.com/whosh289-dotcom/finance-quest`
+- **Sibling Learning Tools**: [Notes Maker](https://notes-maker.whosh289.workers.dev/), [Pharmacy Interactive](https://pharmacy-interactive.pages.dev/)
